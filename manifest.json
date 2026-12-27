@@ -1,17 +1,30 @@
 {
-  "name": "இளவரசியின் வண்ணக்கோலம்",
-  "short_name": "இளவரசி",
-  "description": "சமையல், நலம், பாடல், கதை, நினைவூட்டல்",
-  "lang": "ta",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#00606B",
-  "theme_color": "#004650",
-  "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+ "name": "இளவரசியின் வண்ணக்கோலம்",
+ "short_name": "இளவரசி",
+ "lang": "ta",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#004650",
+ "theme_color": "#004650",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
 }
